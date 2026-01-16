@@ -1,0 +1,11 @@
+# MCP (Model Context Protocol) Server SDK
+mcp>=1.0.0
+
+# Python Reddit API Wrapper - Reddit API的核心库
+praw>=7.7.0
+
+# Pydantic - 数据验证和序列化
+pydantic>=2.0.0
+
+# python-dotenv - 环境变量管理
+python-dotenv>=1.0.0
